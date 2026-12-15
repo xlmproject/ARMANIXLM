@@ -1,0 +1,500 @@
+# ARMANI — Stellar organization information
+# Organization-level metadata plus custom website catalogue entries.
+# No [[CURRENCIES]] records are declared because no issuer public keys were supplied.
+VERSION = "2.0.0"
+NETWORK_PASSPHRASE = "Public Global Stellar Network ; September 2015"
+HORIZON_URL = "https://horizon.stellar.org"
+ACCOUNTS = []
+
+[DOCUMENTATION]
+ORG_NAME = "ARMANI"
+ORG_URL = "https://armanixlm.pages.dev/"
+ORG_LOGO = "https://armanixlm.pages.dev/assets/logos/armani/logo.svg"
+ORG_DESCRIPTION = "ARMANI is a curated directory-style website showcasing names from luxury, fashion, hospitality, technology, finance, resources and global business categories. The site links to StellarTerm for general trading discovery. Directory display does not establish affiliation, endorsement, asset issuance or issuer identity."
+
+[CATALOG]
+CATALOG_TYPE = "Website directory; not an on-chain currency registry"
+ENTRY_COUNT = 95
+
+[[CATALOG.ENTRIES]]
+NAME = "CARTIER"
+CATEGORY = "Luxury & Fashion"
+DESCRIPTION = "A luxury name associated with jewellery, watches and refined accessories."
+IMAGE = "https://armanixlm.pages.dev/assets/logos/cartier/logo.svg"
+[[CATALOG.ENTRIES]]
+NAME = "EA7"
+CATEGORY = "Luxury & Fashion"
+DESCRIPTION = "A sport-inspired fashion label presented in the style and activewear category."
+IMAGE = "https://armanixlm.pages.dev/assets/logos/ea7/logo.svg"
+[[CATALOG.ENTRIES]]
+NAME = "ARMANI"
+CATEGORY = "Luxury & Fashion"
+DESCRIPTION = "A fashion-house name associated with apparel, accessories and contemporary luxury."
+IMAGE = "https://armanixlm.pages.dev/assets/logos/armani/logo.svg"
+[[CATALOG.ENTRIES]]
+NAME = "CLUBS PRIVE"
+CATEGORY = "Brands & Organisations"
+DESCRIPTION = "CLUBS PRIVE is presented as a directory label in this showcase. Confirm the exact organization, issuer and asset details independently."
+IMAGE = "https://armanixlm.pages.dev/assets/logos/clubs-prive/logo.svg"
+[[CATALOG.ENTRIES]]
+NAME = "GUCCI"
+CATEGORY = "Luxury & Fashion"
+DESCRIPTION = "A luxury fashion name associated with leather goods, apparel and accessories."
+IMAGE = "https://armanixlm.pages.dev/assets/logos/gucci/logo.svg"
+[[CATALOG.ENTRIES]]
+NAME = "LAURENT"
+CATEGORY = "Luxury & Fashion"
+DESCRIPTION = "LAURENT is presented as a directory label in this showcase. Confirm the exact organization, issuer and asset details independently."
+IMAGE = "https://armanixlm.pages.dev/assets/logos/laurent/logo.svg"
+[[CATALOG.ENTRIES]]
+NAME = "CHANEL"
+CATEGORY = "Luxury & Fashion"
+DESCRIPTION = "A luxury fashion name associated with couture, fragrance and accessories."
+IMAGE = "https://armanixlm.pages.dev/assets/logos/chanel/logo.svg"
+[[CATALOG.ENTRIES]]
+NAME = "COCO"
+CATEGORY = "Luxury & Fashion"
+DESCRIPTION = "COCO is presented as a directory label in this showcase. Confirm the exact organization, issuer and asset details independently."
+IMAGE = "https://armanixlm.pages.dev/assets/logos/coco/logo.svg"
+[[CATALOG.ENTRIES]]
+NAME = "BALMAIN"
+CATEGORY = "Luxury & Fashion"
+DESCRIPTION = "A fashion name associated with modern couture and statement apparel."
+IMAGE = "https://armanixlm.pages.dev/assets/logos/balmain/logo.svg"
+[[CATALOG.ENTRIES]]
+NAME = "BERLUTI"
+CATEGORY = "Luxury & Fashion"
+DESCRIPTION = "A luxury name associated with leather craftsmanship, footwear and menswear."
+IMAGE = "https://armanixlm.pages.dev/assets/logos/berluti/logo.svg"
+[[CATALOG.ENTRIES]]
+NAME = "BORSALINO"
+CATEGORY = "Luxury & Fashion"
+DESCRIPTION = "A name associated with classic hat-making and refined accessories."
+IMAGE = "https://armanixlm.pages.dev/assets/logos/borsalino/logo.svg"
+[[CATALOG.ENTRIES]]
+NAME = "JIMMY CHOO"
+CATEGORY = "Brands & Organisations"
+DESCRIPTION = "A luxury fashion name associated with footwear and accessories."
+IMAGE = "https://armanixlm.pages.dev/assets/logos/jimmy-choo/logo.svg"
+[[CATALOG.ENTRIES]]
+NAME = "GIVENCHY"
+CATEGORY = "Luxury & Fashion"
+DESCRIPTION = "A fashion and beauty name associated with couture and modern design."
+IMAGE = "https://armanixlm.pages.dev/assets/logos/givenchy/logo.svg"
+[[CATALOG.ENTRIES]]
+NAME = "FENDI"
+CATEGORY = "Luxury & Fashion"
+DESCRIPTION = "A luxury fashion name associated with leather goods and ready-to-wear."
+IMAGE = "https://armanixlm.pages.dev/assets/logos/fendi/logo.svg"
+[[CATALOG.ENTRIES]]
+NAME = "KENZO"
+CATEGORY = "Luxury & Fashion"
+DESCRIPTION = "A fashion name known for expressive patterns and contemporary streetwear influences."
+IMAGE = "https://armanixlm.pages.dev/assets/logos/kenzo/logo.svg"
+[[CATALOG.ENTRIES]]
+NAME = "MAINBOCHER"
+CATEGORY = "Luxury & Fashion"
+DESCRIPTION = "MAINBOCHER is presented as a directory label in this showcase. Confirm the exact organization, issuer and asset details independently."
+IMAGE = "https://armanixlm.pages.dev/assets/logos/mainbocher/logo.svg"
+[[CATALOG.ENTRIES]]
+NAME = "VERSACE"
+CATEGORY = "Luxury & Fashion"
+DESCRIPTION = "A fashion name associated with bold luxury apparel and accessories."
+IMAGE = "https://armanixlm.pages.dev/assets/logos/versace/logo.svg"
+[[CATALOG.ENTRIES]]
+NAME = "VALENTINO"
+CATEGORY = "Luxury & Fashion"
+DESCRIPTION = "A luxury fashion name associated with couture and elegant design."
+IMAGE = "https://armanixlm.pages.dev/assets/logos/valentino/logo.svg"
+[[CATALOG.ENTRIES]]
+NAME = "BYD"
+CATEGORY = "Automotive & Sport"
+DESCRIPTION = "An automotive and technology name associated with electric vehicles and batteries."
+IMAGE = "https://armanixlm.pages.dev/assets/logos/byd/logo.svg"
+[[CATALOG.ENTRIES]]
+NAME = "PUMA"
+CATEGORY = "Automotive & Sport"
+DESCRIPTION = "A sportswear name associated with athletic footwear, apparel and equipment."
+IMAGE = "https://armanixlm.pages.dev/assets/logos/puma/logo.svg"
+[[CATALOG.ENTRIES]]
+NAME = "GAP"
+CATEGORY = "Brands & Organisations"
+DESCRIPTION = "A retail fashion name associated with casual clothing and everyday essentials."
+IMAGE = "https://armanixlm.pages.dev/assets/logos/gap/logo.svg"
+[[CATALOG.ENTRIES]]
+NAME = "VISA"
+CATEGORY = "Payments & Banking"
+DESCRIPTION = "A payments-network name associated with electronic payment services."
+IMAGE = "https://armanixlm.pages.dev/assets/logos/visa/logo.svg"
+[[CATALOG.ENTRIES]]
+NAME = "ICBC"
+CATEGORY = "Payments & Banking"
+DESCRIPTION = "A banking name associated with commercial and financial services."
+IMAGE = "https://armanixlm.pages.dev/assets/logos/icbc/logo.svg"
+[[CATALOG.ENTRIES]]
+NAME = "VOLKSWAGEN"
+CATEGORY = "Automotive & Sport"
+DESCRIPTION = "An automotive name associated with passenger vehicles and mobility."
+IMAGE = "https://armanixlm.pages.dev/assets/logos/volkswagen/logo.svg"
+[[CATALOG.ENTRIES]]
+NAME = "LOUIS"
+CATEGORY = "Luxury & Fashion"
+DESCRIPTION = "LOUIS is presented as a directory label in this showcase. Confirm the exact organization, issuer and asset details independently."
+IMAGE = "https://armanixlm.pages.dev/assets/logos/louis/logo.svg"
+[[CATALOG.ENTRIES]]
+NAME = "HERMES"
+CATEGORY = "Luxury & Fashion"
+DESCRIPTION = "A luxury name associated with leather goods, fashion and accessories."
+IMAGE = "https://armanixlm.pages.dev/assets/logos/hermes/logo.svg"
+[[CATALOG.ENTRIES]]
+NAME = "PRADA"
+CATEGORY = "Luxury & Fashion"
+DESCRIPTION = "A luxury fashion name associated with apparel, leather goods and accessories."
+IMAGE = "https://armanixlm.pages.dev/assets/logos/prada/logo.svg"
+[[CATALOG.ENTRIES]]
+NAME = "BALENCIAGA"
+CATEGORY = "Luxury & Fashion"
+DESCRIPTION = "A fashion name associated with contemporary luxury apparel and design."
+IMAGE = "https://armanixlm.pages.dev/assets/logos/balenciaga/logo.svg"
+[[CATALOG.ENTRIES]]
+NAME = "LEVIS"
+CATEGORY = "Luxury & Fashion"
+DESCRIPTION = "A clothing name associated with denim and casual apparel."
+IMAGE = "https://armanixlm.pages.dev/assets/logos/levis/logo.svg"
+[[CATALOG.ENTRIES]]
+NAME = "FASHION"
+CATEGORY = "Luxury & Fashion"
+DESCRIPTION = "FASHION is listed in the luxury & fashion collection. Review issuer and asset information before trading."
+IMAGE = "https://armanixlm.pages.dev/assets/logos/fashion/logo.svg"
+[[CATALOG.ENTRIES]]
+NAME = "COACH"
+CATEGORY = "Luxury & Fashion"
+DESCRIPTION = "A fashion accessories name associated with leather goods and handbags."
+IMAGE = "https://armanixlm.pages.dev/assets/logos/coach/logo.svg"
+[[CATALOG.ENTRIES]]
+NAME = "PVH"
+CATEGORY = "Luxury & Fashion"
+DESCRIPTION = "A fashion group name connected with apparel brands and retail."
+IMAGE = "https://armanixlm.pages.dev/assets/logos/pvh/logo.svg"
+[[CATALOG.ENTRIES]]
+NAME = "LAUDER"
+CATEGORY = "Luxury & Fashion"
+DESCRIPTION = "A directory label associated with the Estée Lauder name; verify the intended asset identity."
+IMAGE = "https://armanixlm.pages.dev/assets/logos/lauder/logo.svg"
+[[CATALOG.ENTRIES]]
+NAME = "RICHEMONT"
+CATEGORY = "Luxury & Fashion"
+DESCRIPTION = "A luxury-goods group name associated with jewellery, watches and accessories."
+IMAGE = "https://armanixlm.pages.dev/assets/logos/richemont/logo.svg"
+[[CATALOG.ENTRIES]]
+NAME = "KERING"
+CATEGORY = "Luxury & Fashion"
+DESCRIPTION = "A luxury-goods group name associated with fashion and related brands."
+IMAGE = "https://armanixlm.pages.dev/assets/logos/kering/logo.svg"
+[[CATALOG.ENTRIES]]
+NAME = "LVMH"
+CATEGORY = "Luxury & Fashion"
+DESCRIPTION = "A luxury-goods group name associated with fashion, wines and spirits, beauty and more."
+IMAGE = "https://armanixlm.pages.dev/assets/logos/lvmh/logo.svg"
+[[CATALOG.ENTRIES]]
+NAME = "ITT"
+CATEGORY = "Education & Services"
+DESCRIPTION = "ITT is listed in the education & services collection. Review issuer and asset information before trading."
+IMAGE = "https://armanixlm.pages.dev/assets/logos/itt/logo.svg"
+[[CATALOG.ENTRIES]]
+NAME = "ALERIS"
+CATEGORY = "Education & Services"
+DESCRIPTION = "ALERIS is listed in the education & services collection. Review issuer and asset information before trading."
+IMAGE = "https://armanixlm.pages.dev/assets/logos/aleris/logo.svg"
+[[CATALOG.ENTRIES]]
+NAME = "ADTALEM"
+CATEGORY = "Education & Services"
+DESCRIPTION = "ADTALEM is listed in the education & services collection. Review issuer and asset information before trading."
+IMAGE = "https://armanixlm.pages.dev/assets/logos/adtalem/logo.svg"
+[[CATALOG.ENTRIES]]
+NAME = "ZOVIO"
+CATEGORY = "Education & Services"
+DESCRIPTION = "ZOVIO is listed in the education & services collection. Review issuer and asset information before trading."
+IMAGE = "https://armanixlm.pages.dev/assets/logos/zovio/logo.svg"
+[[CATALOG.ENTRIES]]
+NAME = "CAREER"
+CATEGORY = "Education & Services"
+DESCRIPTION = "CAREER is presented as a directory label in this showcase. Confirm the exact organization, issuer and asset details independently."
+IMAGE = "https://armanixlm.pages.dev/assets/logos/career/logo.svg"
+[[CATALOG.ENTRIES]]
+NAME = "LAUREATE"
+CATEGORY = "Education & Services"
+DESCRIPTION = "LAUREATE is listed in the education & services collection. Review issuer and asset information before trading."
+IMAGE = "https://armanixlm.pages.dev/assets/logos/laureate/logo.svg"
+[[CATALOG.ENTRIES]]
+NAME = "ADT"
+CATEGORY = "Security & Other"
+DESCRIPTION = "A security-services name associated with monitored protection and smart-home services."
+IMAGE = "https://armanixlm.pages.dev/assets/logos/adt/logo.svg"
+[[CATALOG.ENTRIES]]
+NAME = "SHERATON"
+CATEGORY = "Hospitality & Leisure"
+DESCRIPTION = "A hospitality name associated with hotels and travel stays."
+IMAGE = "https://armanixlm.pages.dev/assets/logos/sheraton/logo.svg"
+[[CATALOG.ENTRIES]]
+NAME = "PROMUS"
+CATEGORY = "Hospitality & Leisure"
+DESCRIPTION = "PROMUS is presented as a directory label in this showcase. Confirm the exact organization, issuer and asset details independently."
+IMAGE = "https://armanixlm.pages.dev/assets/logos/promus/logo.svg"
+[[CATALOG.ENTRIES]]
+NAME = "DOUBLETREE"
+CATEGORY = "Hospitality & Leisure"
+DESCRIPTION = "A hospitality name associated with full-service hotels."
+IMAGE = "https://armanixlm.pages.dev/assets/logos/doubletree/logo.svg"
+[[CATALOG.ENTRIES]]
+NAME = "CANOPY"
+CATEGORY = "Hospitality & Leisure"
+DESCRIPTION = "A hospitality label used for lifestyle hotel experiences."
+IMAGE = "https://armanixlm.pages.dev/assets/logos/canopy/logo.svg"
+[[CATALOG.ENTRIES]]
+NAME = "CONRAD"
+CATEGORY = "Hospitality & Leisure"
+DESCRIPTION = "A hospitality name associated with luxury hotels and resorts."
+IMAGE = "https://armanixlm.pages.dev/assets/logos/conrad/logo.svg"
+[[CATALOG.ENTRIES]]
+NAME = "WALDORF"
+CATEGORY = "Hospitality & Leisure"
+DESCRIPTION = "A hospitality name associated with luxury hotel experiences."
+IMAGE = "https://armanixlm.pages.dev/assets/logos/waldorf/logo.svg"
+[[CATALOG.ENTRIES]]
+NAME = "HILTON"
+CATEGORY = "Hospitality & Leisure"
+DESCRIPTION = "A hospitality group name associated with hotels and travel services."
+IMAGE = "https://armanixlm.pages.dev/assets/logos/hilton/logo.svg"
+[[CATALOG.ENTRIES]]
+NAME = "HAMPTON"
+CATEGORY = "Hospitality & Leisure"
+DESCRIPTION = "A hospitality name associated with hotel accommodation."
+IMAGE = "https://armanixlm.pages.dev/assets/logos/hampton/logo.svg"
+[[CATALOG.ENTRIES]]
+NAME = "ARCHON"
+CATEGORY = "Hospitality & Leisure"
+DESCRIPTION = "ARCHON is presented as a directory label in this showcase. Confirm the exact organization, issuer and asset details independently."
+IMAGE = "https://armanixlm.pages.dev/assets/logos/archon/logo.svg"
+[[CATALOG.ENTRIES]]
+NAME = "MGM"
+CATEGORY = "Hospitality & Leisure"
+DESCRIPTION = "An entertainment and hospitality name associated with resorts and leisure."
+IMAGE = "https://armanixlm.pages.dev/assets/logos/mgm/logo.svg"
+[[CATALOG.ENTRIES]]
+NAME = "BELLAGIO"
+CATEGORY = "Hospitality & Leisure"
+DESCRIPTION = "A hospitality and resort name associated with Las Vegas."
+IMAGE = "https://armanixlm.pages.dev/assets/logos/bellagio/logo.svg"
+[[CATALOG.ENTRIES]]
+NAME = "SANDS"
+CATEGORY = "Hospitality & Leisure"
+DESCRIPTION = "A hospitality and leisure name associated with destination resorts."
+IMAGE = "https://armanixlm.pages.dev/assets/logos/sands/logo.svg"
+[[CATALOG.ENTRIES]]
+NAME = "ROYALGOLD"
+CATEGORY = "Mining & Materials"
+DESCRIPTION = "A mining-sector name associated with royalty interests in precious metals."
+IMAGE = "https://armanixlm.pages.dev/assets/logos/royalgold/logo.svg"
+[[CATALOG.ENTRIES]]
+NAME = "NEWMONT"
+CATEGORY = "Mining & Materials"
+DESCRIPTION = "A mining name associated with gold and other mineral production."
+IMAGE = "https://armanixlm.pages.dev/assets/logos/newmont/logo.svg"
+[[CATALOG.ENTRIES]]
+NAME = "ORICA"
+CATEGORY = "Mining & Materials"
+DESCRIPTION = "A materials and mining-services name associated with explosives and blasting systems."
+IMAGE = "https://armanixlm.pages.dev/assets/logos/orica/logo.svg"
+[[CATALOG.ENTRIES]]
+NAME = "RANDGOLD"
+CATEGORY = "Mining & Materials"
+DESCRIPTION = "A mining-related name; verify the intended organization and current issuer details."
+IMAGE = "https://armanixlm.pages.dev/assets/logos/randgold/logo.svg"
+[[CATALOG.ENTRIES]]
+NAME = "RIO TINTO"
+CATEGORY = "Brands & Organisations"
+DESCRIPTION = "A mining group name associated with metals and minerals."
+IMAGE = "https://armanixlm.pages.dev/assets/logos/rio-tinto/logo.svg"
+[[CATALOG.ENTRIES]]
+NAME = "FRESNILLO"
+CATEGORY = "Mining & Materials"
+DESCRIPTION = "A mining name associated with precious-metals production."
+IMAGE = "https://armanixlm.pages.dev/assets/logos/fresnillo/logo.svg"
+[[CATALOG.ENTRIES]]
+NAME = "VEDANTA"
+CATEGORY = "Mining & Materials"
+DESCRIPTION = "A resources group name associated with metals, mining and energy."
+IMAGE = "https://armanixlm.pages.dev/assets/logos/vedanta/logo.svg"
+[[CATALOG.ENTRIES]]
+NAME = "HOCHSCHILD"
+CATEGORY = "Mining & Materials"
+DESCRIPTION = "A mining name associated with precious metals."
+IMAGE = "https://armanixlm.pages.dev/assets/logos/hochschild/logo.svg"
+[[CATALOG.ENTRIES]]
+NAME = "ADM"
+CATEGORY = "Consumer & Healthcare"
+DESCRIPTION = "A food and agricultural processing name associated with supply chains and ingredients."
+IMAGE = "https://armanixlm.pages.dev/assets/logos/adm/logo.svg"
+[[CATALOG.ENTRIES]]
+NAME = "IBM"
+CATEGORY = "Technology & Media"
+DESCRIPTION = "A technology name associated with enterprise computing, software and services."
+IMAGE = "https://armanixlm.pages.dev/assets/logos/ibm/logo.svg"
+[[CATALOG.ENTRIES]]
+NAME = "EXXONMOBIL"
+CATEGORY = "Energy & Utilities"
+DESCRIPTION = "An energy name associated with oil, gas, chemicals and lower-emissions technologies."
+IMAGE = "https://armanixlm.pages.dev/assets/logos/exxonmobil/logo.svg"
+[[CATALOG.ENTRIES]]
+NAME = "EXPRESS"
+CATEGORY = "Luxury & Fashion"
+DESCRIPTION = "EXPRESS is listed in the luxury & fashion collection. Review issuer and asset information before trading."
+IMAGE = "https://armanixlm.pages.dev/assets/logos/express/logo.svg"
+[[CATALOG.ENTRIES]]
+NAME = "ORACLE"
+CATEGORY = "Technology & Media"
+DESCRIPTION = "A technology name associated with enterprise software, databases and cloud services."
+IMAGE = "https://armanixlm.pages.dev/assets/logos/oracle/logo.svg"
+[[CATALOG.ENTRIES]]
+NAME = "AT&T"
+CATEGORY = "Technology & Media"
+DESCRIPTION = "A telecommunications name associated with connectivity and communications."
+IMAGE = "https://armanixlm.pages.dev/assets/logos/at-t/logo.svg"
+[[CATALOG.ENTRIES]]
+NAME = "INTEL"
+CATEGORY = "Technology & Media"
+DESCRIPTION = "A semiconductor name associated with processors and computing platforms."
+IMAGE = "https://armanixlm.pages.dev/assets/logos/intel/logo.svg"
+[[CATALOG.ENTRIES]]
+NAME = "EBAY"
+CATEGORY = "Technology & Media"
+DESCRIPTION = "An online marketplace name connecting buyers and sellers."
+IMAGE = "https://armanixlm.pages.dev/assets/logos/ebay/logo.svg"
+[[CATALOG.ENTRIES]]
+NAME = "BERKSHIRE"
+CATEGORY = "Payments & Banking"
+DESCRIPTION = "A holding-company name; verify the specific entity and asset issuer."
+IMAGE = "https://armanixlm.pages.dev/assets/logos/berkshire/logo.svg"
+[[CATALOG.ENTRIES]]
+NAME = "BEST BUY"
+CATEGORY = "Brands & Organisations"
+DESCRIPTION = "A retail name associated with consumer electronics and services."
+IMAGE = "https://armanixlm.pages.dev/assets/logos/best-buy/logo.svg"
+[[CATALOG.ENTRIES]]
+NAME = "BANK OF AMERICA"
+CATEGORY = "Brands & Organisations"
+DESCRIPTION = "A banking name associated with consumer, commercial and investment services."
+IMAGE = "https://armanixlm.pages.dev/assets/logos/bank-of-america/logo.svg"
+[[CATALOG.ENTRIES]]
+NAME = "PEPSICO"
+CATEGORY = "Consumer & Healthcare"
+DESCRIPTION = "A consumer-goods name associated with beverages and convenient foods."
+IMAGE = "https://armanixlm.pages.dev/assets/logos/pepsico/logo.svg"
+[[CATALOG.ENTRIES]]
+NAME = "TARGET"
+CATEGORY = "Consumer & Healthcare"
+DESCRIPTION = "A retail name associated with general merchandise and everyday shopping."
+IMAGE = "https://armanixlm.pages.dev/assets/logos/target/logo.svg"
+[[CATALOG.ENTRIES]]
+NAME = "3M"
+CATEGORY = "Consumer & Healthcare"
+DESCRIPTION = "A diversified technology and manufacturing name."
+IMAGE = "https://armanixlm.pages.dev/assets/logos/3m/logo.svg"
+[[CATALOG.ENTRIES]]
+NAME = "JOHNSON"
+CATEGORY = "Consumer & Healthcare"
+DESCRIPTION = "An ambiguous corporate label; verify the intended Johnson entity and issuer."
+IMAGE = "https://armanixlm.pages.dev/assets/logos/johnson/logo.svg"
+[[CATALOG.ENTRIES]]
+NAME = "GENERAL MILLS"
+CATEGORY = "Brands & Organisations"
+DESCRIPTION = "A food company name associated with packaged foods and consumer brands."
+IMAGE = "https://armanixlm.pages.dev/assets/logos/general-mills/logo.svg"
+[[CATALOG.ENTRIES]]
+NAME = "JPMORGAN"
+CATEGORY = "Payments & Banking"
+DESCRIPTION = "A financial-services name associated with banking and investment services."
+IMAGE = "https://armanixlm.pages.dev/assets/logos/jpmorgan/logo.svg"
+[[CATALOG.ENTRIES]]
+NAME = "DUPONT"
+CATEGORY = "Brands & Organisations"
+DESCRIPTION = "A materials-science name associated with specialty materials and innovation."
+IMAGE = "https://armanixlm.pages.dev/assets/logos/dupont/logo.svg"
+[[CATALOG.ENTRIES]]
+NAME = "DUKE ENERGY"
+CATEGORY = "Brands & Organisations"
+DESCRIPTION = "An energy name associated with electric and gas utility services."
+IMAGE = "https://armanixlm.pages.dev/assets/logos/duke-energy/logo.svg"
+[[CATALOG.ENTRIES]]
+NAME = "RITE AID"
+CATEGORY = "Brands & Organisations"
+DESCRIPTION = "A pharmacy retail name; verify current corporate and asset status."
+IMAGE = "https://armanixlm.pages.dev/assets/logos/rite-aid/logo.svg"
+[[CATALOG.ENTRIES]]
+NAME = "SANDISK"
+CATEGORY = "Technology & Media"
+DESCRIPTION = "A data-storage name associated with flash memory and storage products."
+IMAGE = "https://armanixlm.pages.dev/assets/logos/sandisk/logo.svg"
+[[CATALOG.ENTRIES]]
+NAME = "HOLDINGS"
+CATEGORY = "Security & Other"
+DESCRIPTION = "HOLDINGS is presented as a directory label in this showcase. Confirm the exact organization, issuer and asset details independently."
+IMAGE = "https://armanixlm.pages.dev/assets/logos/holdings/logo.svg"
+[[CATALOG.ENTRIES]]
+NAME = "CISCO"
+CATEGORY = "Technology & Media"
+DESCRIPTION = "A technology name associated with networking, cybersecurity and collaboration."
+IMAGE = "https://armanixlm.pages.dev/assets/logos/cisco/logo.svg"
+[[CATALOG.ENTRIES]]
+NAME = "CVS"
+CATEGORY = "Consumer & Healthcare"
+DESCRIPTION = "A healthcare and pharmacy-services name."
+IMAGE = "https://armanixlm.pages.dev/assets/logos/cvs/logo.svg"
+[[CATALOG.ENTRIES]]
+NAME = "DISNEY"
+CATEGORY = "Technology & Media"
+DESCRIPTION = "An entertainment name associated with film, television, streaming and experiences."
+IMAGE = "https://armanixlm.pages.dev/assets/logos/disney/logo.svg"
+[[CATALOG.ENTRIES]]
+NAME = "CHEVRON"
+CATEGORY = "Energy & Utilities"
+DESCRIPTION = "An energy name associated with oil, gas and energy technologies."
+IMAGE = "https://armanixlm.pages.dev/assets/logos/chevron/logo.svg"
+[[CATALOG.ENTRIES]]
+NAME = "FOX"
+CATEGORY = "Technology & Media"
+DESCRIPTION = "A media and entertainment name; verify the specific entity intended."
+IMAGE = "https://armanixlm.pages.dev/assets/logos/fox/logo.svg"
+[[CATALOG.ENTRIES]]
+NAME = "FIRST"
+CATEGORY = "Payments & Banking"
+DESCRIPTION = "FIRST is presented as a directory label in this showcase. Confirm the exact organization, issuer and asset details independently."
+IMAGE = "https://armanixlm.pages.dev/assets/logos/first/logo.svg"
+[[CATALOG.ENTRIES]]
+NAME = "PGIM"
+CATEGORY = "Insurance & Investment"
+DESCRIPTION = "An investment-management name associated with institutional and individual investors."
+IMAGE = "https://armanixlm.pages.dev/assets/logos/pgim/logo.svg"
+[[CATALOG.ENTRIES]]
+NAME = "GMO LLC"
+CATEGORY = "Brands & Organisations"
+DESCRIPTION = "GMO LLC is presented as a directory label in this showcase. Confirm the exact organization, issuer and asset details independently."
+IMAGE = "https://armanixlm.pages.dev/assets/logos/gmo-llc/logo.svg"
+[[CATALOG.ENTRIES]]
+NAME = "METLIFE"
+CATEGORY = "Insurance & Investment"
+DESCRIPTION = "An insurance and financial-services name."
+IMAGE = "https://armanixlm.pages.dev/assets/logos/metlife/logo.svg"
+[[CATALOG.ENTRIES]]
+NAME = "HOLT"
+CATEGORY = "Security & Other"
+DESCRIPTION = "HOLT is presented as a directory label in this showcase. Confirm the exact organization, issuer and asset details independently."
+IMAGE = "https://armanixlm.pages.dev/assets/logos/holt/logo.svg"
+
+[PROJECT_STATEMENT]
+OWNER_PROVIDED_TEXT = "The token and its website will remain active on Cloudflare indefinitely. The buyer holds full, definitive ownership of the tokens."
+VERIFICATION_NOTE = "This is owner-provided wording, not an independently verified guarantee. Cloudflare availability and legal ownership rights cannot be guaranteed by this metadata file."
+
+# To publish actual Stellar currency records, add one [[CURRENCIES]] block per asset
+# only after verifying the exact Code and Issuer public key for that asset.
