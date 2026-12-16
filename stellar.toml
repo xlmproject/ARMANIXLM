@@ -785,10 +785,7 @@ IMAGE = "https://armanixlm.pages.dev/assets/logos/HOLT.png"
 ISSUER = "GBMR7CSCX5CPEBOKIY6VDIG3SVSP474IRVKO7HAH62JLMV7XZC25GOLD"
 ASSET_CODE = "HOLT"
 
-
 [PROJECT_STATEMENT]
 OWNER_PROVIDED_TEXT = "The token and its website will remain active on Cloudflare indefinitely. The buyer holds full, definitive ownership of the tokens."
 VERIFICATION_NOTE = "This is owner-provided wording, not an independently verified guarantee. Cloudflare availability and legal ownership rights cannot be guaranteed by this metadata file."
 
-# To publish actual Stellar currency records, add one [[CURRENCIES]] block per asset
-# only after verifying the exact Code and Issuer public key for that asset.
