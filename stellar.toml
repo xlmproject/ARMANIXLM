@@ -9,7 +9,7 @@ ACCOUNTS = ["GBMR7CSCX5CPEBOKIY6VDIG3SVSP474IRVKO7HAH62JLMV7XZC25GOLD"]
 [DOCUMENTATION]
 ORG_NAME = "ARMANI"
 ORG_URL = "https://armanixlm.pages.dev/"
-ORG_LOGO = "https://armanixlm.pages.dev/assets/logos/armani.svg"
+ORG_LOGO = "https://armanixlm.pages.dev/assets/logos/armani.png"
 ORG_DESCRIPTION = "ARMANI is a curated directory-style website showcasing names from luxury, fashion, hospitality, technology, finance, resources and global business categories. The site links to StellarTerm for general trading discovery. Directory display does not establish affiliation, endorsement, asset issuance or issuer identity."
 
 [CATALOG]
@@ -21,667 +21,777 @@ DEFAULT_ISSUER = "GBMR7CSCX5CPEBOKIY6VDIG3SVSP474IRVKO7HAH62JLMV7XZC25GOLD"
 NAME = "CARTIER"
 CATEGORY = "Luxury & Fashion"
 DESCRIPTION = "A luxury name associated with jewellery, watches and refined accessories."
-IMAGE = "https://armanixlm.pages.dev/assets/logos/cartier.svg"
+IMAGE = "https://armanixlm.pages.dev/assets/logos/cartier.png"
 ISSUER = "GBMR7CSCX5CPEBOKIY6VDIG3SVSP474IRVKO7HAH62JLMV7XZC25GOLD"
 ASSET_CODE = "CARTIER"
+
 [[CATALOG.ENTRIES]]
 NAME = "EA7"
 CATEGORY = "Luxury & Fashion"
 DESCRIPTION = "A sport-inspired fashion label presented in the style and activewear category."
-IMAGE = "https://armanixlm.pages.dev/assets/logos/ea7.svg"
+IMAGE = "https://armanixlm.pages.dev/assets/logos/ea7.png"
 ISSUER = "GBMR7CSCX5CPEBOKIY6VDIG3SVSP474IRVKO7HAH62JLMV7XZC25GOLD"
 ASSET_CODE = "EA7"
+
 [[CATALOG.ENTRIES]]
 NAME = "ARMANI"
 CATEGORY = "Luxury & Fashion"
 DESCRIPTION = "A fashion-house name associated with apparel, accessories and contemporary luxury."
-IMAGE = "https://armanixlm.pages.dev/assets/logos/armani.svg"
+IMAGE = "https://armanixlm.pages.dev/assets/logos/armani.png"
 ISSUER = "GBMR7CSCX5CPEBOKIY6VDIG3SVSP474IRVKO7HAH62JLMV7XZC25GOLD"
 ASSET_CODE = "ARMANI"
+
 [[CATALOG.ENTRIES]]
-NAME = "CLUBS PRIVE"
+NAME = "CLUBS"
 CATEGORY = "Brands & Organisations"
-DESCRIPTION = "CLUBS PRIVE is presented as a directory label in this showcase. Confirm the exact organization, issuer and asset details independently."
-IMAGE = "https://armanixlm.pages.dev/assets/logos/clubs-prive.svg"
+DESCRIPTION = "CLUBS is presented as a directory label in this showcase. Confirm the exact organization, issuer and asset details independently."
+IMAGE = "https://armanixlm.pages.dev/assets/logos/CLUBS.png"
 ISSUER = "GBMR7CSCX5CPEBOKIY6VDIG3SVSP474IRVKO7HAH62JLMV7XZC25GOLD"
-ASSET_CODE = "" # Directory label is not a valid 1–12 character alphanumeric Stellar asset code.
+ASSET_CODE = ""
+
+[[CATALOG.ENTRIES]]
+NAME = "PRIVE"
+CATEGORY = "Brands & Organisations"
+DESCRIPTION = "PRIVE is presented as a directory label in this showcase. Confirm the exact organization, issuer and asset details independently."
+IMAGE = "https://armanixlm.pages.dev/assets/logos/PRIVE.png"
+ISSUER = "GBMR7CSCX5CPEBOKIY6VDIG3SVSP474IRVKO7HAH62JLMV7XZC25GOLD"
+ASSET_CODE = ""
+
 [[CATALOG.ENTRIES]]
 NAME = "GUCCI"
 CATEGORY = "Luxury & Fashion"
 DESCRIPTION = "A luxury fashion name associated with leather goods, apparel and accessories."
-IMAGE = "https://armanixlm.pages.dev/assets/logos/gucci.svg"
+IMAGE = "https://armanixlm.pages.dev/assets/logos/GUCCI.png"
 ISSUER = "GBMR7CSCX5CPEBOKIY6VDIG3SVSP474IRVKO7HAH62JLMV7XZC25GOLD"
 ASSET_CODE = "GUCCI"
+
 [[CATALOG.ENTRIES]]
 NAME = "LAURENT"
 CATEGORY = "Luxury & Fashion"
 DESCRIPTION = "LAURENT is presented as a directory label in this showcase. Confirm the exact organization, issuer and asset details independently."
-IMAGE = "https://armanixlm.pages.dev/assets/logos/laurent.svg"
+IMAGE = "https://armanixlm.pages.dev/assets/logos/LAURENT.png"
 ISSUER = "GBMR7CSCX5CPEBOKIY6VDIG3SVSP474IRVKO7HAH62JLMV7XZC25GOLD"
 ASSET_CODE = "LAURENT"
+
 [[CATALOG.ENTRIES]]
 NAME = "CHANEL"
 CATEGORY = "Luxury & Fashion"
 DESCRIPTION = "A luxury fashion name associated with couture, fragrance and accessories."
-IMAGE = "https://armanixlm.pages.dev/assets/logos/chanel.svg"
+IMAGE = "https://armanixlm.pages.dev/assets/logos/CHANEL.png"
 ISSUER = "GBMR7CSCX5CPEBOKIY6VDIG3SVSP474IRVKO7HAH62JLMV7XZC25GOLD"
 ASSET_CODE = "CHANEL"
+
 [[CATALOG.ENTRIES]]
 NAME = "COCO"
 CATEGORY = "Luxury & Fashion"
 DESCRIPTION = "COCO is presented as a directory label in this showcase. Confirm the exact organization, issuer and asset details independently."
-IMAGE = "https://armanixlm.pages.dev/assets/logos/coco.svg"
+IMAGE = "https://armanixlm.pages.dev/assets/logos/COCO.png"
 ISSUER = "GBMR7CSCX5CPEBOKIY6VDIG3SVSP474IRVKO7HAH62JLMV7XZC25GOLD"
 ASSET_CODE = "COCO"
+
 [[CATALOG.ENTRIES]]
 NAME = "BALMAIN"
 CATEGORY = "Luxury & Fashion"
 DESCRIPTION = "A fashion name associated with modern couture and statement apparel."
-IMAGE = "https://armanixlm.pages.dev/assets/logos/balmain.svg"
+IMAGE = "https://armanixlm.pages.dev/assets/logos/BALMAIN.png"
 ISSUER = "GBMR7CSCX5CPEBOKIY6VDIG3SVSP474IRVKO7HAH62JLMV7XZC25GOLD"
 ASSET_CODE = "BALMAIN"
+
 [[CATALOG.ENTRIES]]
 NAME = "BERLUTI"
 CATEGORY = "Luxury & Fashion"
 DESCRIPTION = "A luxury name associated with leather craftsmanship, footwear and menswear."
-IMAGE = "https://armanixlm.pages.dev/assets/logos/berluti.svg"
+IMAGE = "https://armanixlm.pages.dev/assets/logos/BERLUTI.png"
 ISSUER = "GBMR7CSCX5CPEBOKIY6VDIG3SVSP474IRVKO7HAH62JLMV7XZC25GOLD"
 ASSET_CODE = "BERLUTI"
+
 [[CATALOG.ENTRIES]]
 NAME = "BORSALINO"
 CATEGORY = "Luxury & Fashion"
 DESCRIPTION = "A name associated with classic hat-making and refined accessories."
-IMAGE = "https://armanixlm.pages.dev/assets/logos/borsalino.svg"
+IMAGE = "https://armanixlm.pages.dev/assets/logos/BORSALINO.png"
 ISSUER = "GBMR7CSCX5CPEBOKIY6VDIG3SVSP474IRVKO7HAH62JLMV7XZC25GOLD"
 ASSET_CODE = "BORSALINO"
+
 [[CATALOG.ENTRIES]]
 NAME = "JIMMY CHOO"
 CATEGORY = "Brands & Organisations"
 DESCRIPTION = "A luxury fashion name associated with footwear and accessories."
-IMAGE = "https://armanixlm.pages.dev/assets/logos/jimmy-choo.svg"
+IMAGE = "https://armanixlm.pages.dev/assets/logos/JIMMYCHOO.png"
 ISSUER = "GBMR7CSCX5CPEBOKIY6VDIG3SVSP474IRVKO7HAH62JLMV7XZC25GOLD"
-ASSET_CODE = "" # Directory label is not a valid 1–12 character alphanumeric Stellar asset code.
+ASSET_CODE = ""
+
 [[CATALOG.ENTRIES]]
 NAME = "GIVENCHY"
 CATEGORY = "Luxury & Fashion"
 DESCRIPTION = "A fashion and beauty name associated with couture and modern design."
-IMAGE = "https://armanixlm.pages.dev/assets/logos/givenchy.svg"
+IMAGE = "https://armanixlm.pages.dev/assets/logos/GIVENCHY.png"
 ISSUER = "GBMR7CSCX5CPEBOKIY6VDIG3SVSP474IRVKO7HAH62JLMV7XZC25GOLD"
 ASSET_CODE = "GIVENCHY"
+
 [[CATALOG.ENTRIES]]
 NAME = "FENDI"
 CATEGORY = "Luxury & Fashion"
 DESCRIPTION = "A luxury fashion name associated with leather goods and ready-to-wear."
-IMAGE = "https://armanixlm.pages.dev/assets/logos/fendi.svg"
+IMAGE = "https://armanixlm.pages.dev/assets/logos/FENDI.png"
 ISSUER = "GBMR7CSCX5CPEBOKIY6VDIG3SVSP474IRVKO7HAH62JLMV7XZC25GOLD"
 ASSET_CODE = "FENDI"
+
 [[CATALOG.ENTRIES]]
 NAME = "KENZO"
 CATEGORY = "Luxury & Fashion"
 DESCRIPTION = "A fashion name known for expressive patterns and contemporary streetwear influences."
-IMAGE = "https://armanixlm.pages.dev/assets/logos/kenzo.svg"
+IMAGE = "https://armanixlm.pages.dev/assets/logos/KENZO.png"
 ISSUER = "GBMR7CSCX5CPEBOKIY6VDIG3SVSP474IRVKO7HAH62JLMV7XZC25GOLD"
 ASSET_CODE = "KENZO"
+
 [[CATALOG.ENTRIES]]
 NAME = "MAINBOCHER"
 CATEGORY = "Luxury & Fashion"
 DESCRIPTION = "MAINBOCHER is presented as a directory label in this showcase. Confirm the exact organization, issuer and asset details independently."
-IMAGE = "https://armanixlm.pages.dev/assets/logos/mainbocher.svg"
+IMAGE = "https://armanixlm.pages.dev/assets/logos/MAINBOCHER.png"
 ISSUER = "GBMR7CSCX5CPEBOKIY6VDIG3SVSP474IRVKO7HAH62JLMV7XZC25GOLD"
 ASSET_CODE = "MAINBOCHER"
+
 [[CATALOG.ENTRIES]]
 NAME = "VERSACE"
 CATEGORY = "Luxury & Fashion"
 DESCRIPTION = "A fashion name associated with bold luxury apparel and accessories."
-IMAGE = "https://armanixlm.pages.dev/assets/logos/versace.svg"
+IMAGE = "https://armanixlm.pages.dev/assets/logos/VERSACE.png"
 ISSUER = "GBMR7CSCX5CPEBOKIY6VDIG3SVSP474IRVKO7HAH62JLMV7XZC25GOLD"
 ASSET_CODE = "VERSACE"
+
 [[CATALOG.ENTRIES]]
 NAME = "VALENTINO"
 CATEGORY = "Luxury & Fashion"
 DESCRIPTION = "A luxury fashion name associated with couture and elegant design."
-IMAGE = "https://armanixlm.pages.dev/assets/logos/valentino.svg"
+IMAGE = "https://armanixlm.pages.dev/assets/logos/VALENTINO.png"
 ISSUER = "GBMR7CSCX5CPEBOKIY6VDIG3SVSP474IRVKO7HAH62JLMV7XZC25GOLD"
 ASSET_CODE = "VALENTINO"
+
 [[CATALOG.ENTRIES]]
 NAME = "BYD"
 CATEGORY = "Automotive & Sport"
 DESCRIPTION = "An automotive and technology name associated with electric vehicles and batteries."
-IMAGE = "https://armanixlm.pages.dev/assets/logos/byd.svg"
+IMAGE = "https://armanixlm.pages.dev/assets/logos/BYD.png"
 ISSUER = "GBMR7CSCX5CPEBOKIY6VDIG3SVSP474IRVKO7HAH62JLMV7XZC25GOLD"
 ASSET_CODE = "BYD"
+
 [[CATALOG.ENTRIES]]
 NAME = "PUMA"
 CATEGORY = "Automotive & Sport"
 DESCRIPTION = "A sportswear name associated with athletic footwear, apparel and equipment."
-IMAGE = "https://armanixlm.pages.dev/assets/logos/puma.svg"
+IMAGE = "https://armanixlm.pages.dev/assets/logos/PUMA.png"
 ISSUER = "GBMR7CSCX5CPEBOKIY6VDIG3SVSP474IRVKO7HAH62JLMV7XZC25GOLD"
 ASSET_CODE = "PUMA"
+
 [[CATALOG.ENTRIES]]
 NAME = "GAP"
 CATEGORY = "Brands & Organisations"
 DESCRIPTION = "A retail fashion name associated with casual clothing and everyday essentials."
-IMAGE = "https://armanixlm.pages.dev/assets/logos/gap.svg"
+IMAGE = "https://armanixlm.pages.dev/assets/logos/GAP.png"
 ISSUER = "GBMR7CSCX5CPEBOKIY6VDIG3SVSP474IRVKO7HAH62JLMV7XZC25GOLD"
 ASSET_CODE = "GAP"
+
 [[CATALOG.ENTRIES]]
 NAME = "VISA"
 CATEGORY = "Payments & Banking"
 DESCRIPTION = "A payments-network name associated with electronic payment services."
-IMAGE = "https://armanixlm.pages.dev/assets/logos/visa.svg"
+IMAGE = "https://armanixlm.pages.dev/assets/logos/VISA.png"
 ISSUER = "GBMR7CSCX5CPEBOKIY6VDIG3SVSP474IRVKO7HAH62JLMV7XZC25GOLD"
 ASSET_CODE = "VISA"
+
 [[CATALOG.ENTRIES]]
 NAME = "ICBC"
 CATEGORY = "Payments & Banking"
 DESCRIPTION = "A banking name associated with commercial and financial services."
-IMAGE = "https://armanixlm.pages.dev/assets/logos/icbc.svg"
+IMAGE = "https://armanixlm.pages.dev/assets/logos/ICBC.png"
 ISSUER = "GBMR7CSCX5CPEBOKIY6VDIG3SVSP474IRVKO7HAH62JLMV7XZC25GOLD"
 ASSET_CODE = "ICBC"
+
 [[CATALOG.ENTRIES]]
 NAME = "VOLKSWAGEN"
 CATEGORY = "Automotive & Sport"
 DESCRIPTION = "An automotive name associated with passenger vehicles and mobility."
-IMAGE = "https://armanixlm.pages.dev/assets/logos/volkswagen.svg"
+IMAGE = "https://armanixlm.pages.dev/assets/logos/VOLKSWAGEN.png"
 ISSUER = "GBMR7CSCX5CPEBOKIY6VDIG3SVSP474IRVKO7HAH62JLMV7XZC25GOLD"
 ASSET_CODE = "VOLKSWAGEN"
+
 [[CATALOG.ENTRIES]]
 NAME = "LOUIS"
 CATEGORY = "Luxury & Fashion"
 DESCRIPTION = "LOUIS is presented as a directory label in this showcase. Confirm the exact organization, issuer and asset details independently."
-IMAGE = "https://armanixlm.pages.dev/assets/logos/louis.svg"
+IMAGE = "https://armanixlm.pages.dev/assets/logos/LOUIS.png"
 ISSUER = "GBMR7CSCX5CPEBOKIY6VDIG3SVSP474IRVKO7HAH62JLMV7XZC25GOLD"
 ASSET_CODE = "LOUIS"
+
 [[CATALOG.ENTRIES]]
 NAME = "HERMES"
 CATEGORY = "Luxury & Fashion"
 DESCRIPTION = "A luxury name associated with leather goods, fashion and accessories."
-IMAGE = "https://armanixlm.pages.dev/assets/logos/hermes.svg"
+IMAGE = "https://armanixlm.pages.dev/assets/logos/HERMES.png"
 ISSUER = "GBMR7CSCX5CPEBOKIY6VDIG3SVSP474IRVKO7HAH62JLMV7XZC25GOLD"
 ASSET_CODE = "HERMES"
+
 [[CATALOG.ENTRIES]]
 NAME = "PRADA"
 CATEGORY = "Luxury & Fashion"
 DESCRIPTION = "A luxury fashion name associated with apparel, leather goods and accessories."
-IMAGE = "https://armanixlm.pages.dev/assets/logos/prada.svg"
+IMAGE = "https://armanixlm.pages.dev/assets/logos/PRADA.png"
 ISSUER = "GBMR7CSCX5CPEBOKIY6VDIG3SVSP474IRVKO7HAH62JLMV7XZC25GOLD"
 ASSET_CODE = "PRADA"
+
 [[CATALOG.ENTRIES]]
 NAME = "BALENCIAGA"
 CATEGORY = "Luxury & Fashion"
 DESCRIPTION = "A fashion name associated with contemporary luxury apparel and design."
-IMAGE = "https://armanixlm.pages.dev/assets/logos/balenciaga.svg"
+IMAGE = "https://armanixlm.pages.dev/assets/logos/BALENCIAGA.png"
 ISSUER = "GBMR7CSCX5CPEBOKIY6VDIG3SVSP474IRVKO7HAH62JLMV7XZC25GOLD"
 ASSET_CODE = "BALENCIAGA"
+
 [[CATALOG.ENTRIES]]
 NAME = "LEVIS"
 CATEGORY = "Luxury & Fashion"
 DESCRIPTION = "A clothing name associated with denim and casual apparel."
-IMAGE = "https://armanixlm.pages.dev/assets/logos/levis.svg"
+IMAGE = "https://armanixlm.pages.dev/assets/logos/LEVIS.png"
 ISSUER = "GBMR7CSCX5CPEBOKIY6VDIG3SVSP474IRVKO7HAH62JLMV7XZC25GOLD"
 ASSET_CODE = "LEVIS"
+
 [[CATALOG.ENTRIES]]
 NAME = "FASHION"
 CATEGORY = "Luxury & Fashion"
 DESCRIPTION = "FASHION is listed in the luxury & fashion collection. Review issuer and asset information before trading."
-IMAGE = "https://armanixlm.pages.dev/assets/logos/fashion.svg"
+IMAGE = "https://armanixlm.pages.dev/assets/logos/FASHION.png"
 ISSUER = "GBMR7CSCX5CPEBOKIY6VDIG3SVSP474IRVKO7HAH62JLMV7XZC25GOLD"
 ASSET_CODE = "FASHION"
+
 [[CATALOG.ENTRIES]]
 NAME = "COACH"
 CATEGORY = "Luxury & Fashion"
 DESCRIPTION = "A fashion accessories name associated with leather goods and handbags."
-IMAGE = "https://armanixlm.pages.dev/assets/logos/coach.svg"
+IMAGE = "https://armanixlm.pages.dev/assets/logos/COACH.png"
 ISSUER = "GBMR7CSCX5CPEBOKIY6VDIG3SVSP474IRVKO7HAH62JLMV7XZC25GOLD"
 ASSET_CODE = "COACH"
+
 [[CATALOG.ENTRIES]]
 NAME = "PVH"
 CATEGORY = "Luxury & Fashion"
 DESCRIPTION = "A fashion group name connected with apparel brands and retail."
-IMAGE = "https://armanixlm.pages.dev/assets/logos/pvh.svg"
+IMAGE = "https://armanixlm.pages.dev/assets/logos/PVH.png"
 ISSUER = "GBMR7CSCX5CPEBOKIY6VDIG3SVSP474IRVKO7HAH62JLMV7XZC25GOLD"
 ASSET_CODE = "PVH"
+
 [[CATALOG.ENTRIES]]
 NAME = "LAUDER"
 CATEGORY = "Luxury & Fashion"
 DESCRIPTION = "A directory label associated with the Estée Lauder name; verify the intended asset identity."
-IMAGE = "https://armanixlm.pages.dev/assets/logos/lauder.svg"
+IMAGE = "https://armanixlm.pages.dev/assets/logos/LAUDER.png"
 ISSUER = "GBMR7CSCX5CPEBOKIY6VDIG3SVSP474IRVKO7HAH62JLMV7XZC25GOLD"
 ASSET_CODE = "LAUDER"
+
 [[CATALOG.ENTRIES]]
 NAME = "RICHEMONT"
 CATEGORY = "Luxury & Fashion"
 DESCRIPTION = "A luxury-goods group name associated with jewellery, watches and accessories."
-IMAGE = "https://armanixlm.pages.dev/assets/logos/richemont.svg"
+IMAGE = "https://armanixlm.pages.dev/assets/logos/RICHEMONT.png"
 ISSUER = "GBMR7CSCX5CPEBOKIY6VDIG3SVSP474IRVKO7HAH62JLMV7XZC25GOLD"
 ASSET_CODE = "RICHEMONT"
+
 [[CATALOG.ENTRIES]]
 NAME = "KERING"
 CATEGORY = "Luxury & Fashion"
 DESCRIPTION = "A luxury-goods group name associated with fashion and related brands."
-IMAGE = "https://armanixlm.pages.dev/assets/logos/kering.svg"
+IMAGE = "https://armanixlm.pages.dev/assets/logos/KERING.png"
 ISSUER = "GBMR7CSCX5CPEBOKIY6VDIG3SVSP474IRVKO7HAH62JLMV7XZC25GOLD"
 ASSET_CODE = "KERING"
+
 [[CATALOG.ENTRIES]]
 NAME = "LVMH"
 CATEGORY = "Luxury & Fashion"
 DESCRIPTION = "A luxury-goods group name associated with fashion, wines and spirits, beauty and more."
-IMAGE = "https://armanixlm.pages.dev/assets/logos/lvmh.svg"
+IMAGE = "https://armanixlm.pages.dev/assets/logos/LVMH.png"
 ISSUER = "GBMR7CSCX5CPEBOKIY6VDIG3SVSP474IRVKO7HAH62JLMV7XZC25GOLD"
 ASSET_CODE = "LVMH"
+
 [[CATALOG.ENTRIES]]
 NAME = "ITT"
 CATEGORY = "Education & Services"
 DESCRIPTION = "ITT is listed in the education & services collection. Review issuer and asset information before trading."
-IMAGE = "https://armanixlm.pages.dev/assets/logos/itt.svg"
+IMAGE = "https://armanixlm.pages.dev/assets/logos/ITT.png"
 ISSUER = "GBMR7CSCX5CPEBOKIY6VDIG3SVSP474IRVKO7HAH62JLMV7XZC25GOLD"
 ASSET_CODE = "ITT"
+
 [[CATALOG.ENTRIES]]
 NAME = "ALERIS"
 CATEGORY = "Education & Services"
 DESCRIPTION = "ALERIS is listed in the education & services collection. Review issuer and asset information before trading."
-IMAGE = "https://armanixlm.pages.dev/assets/logos/aleris.svg"
+IMAGE = "https://armanixlm.pages.dev/assets/logos/ALERIS.png"
 ISSUER = "GBMR7CSCX5CPEBOKIY6VDIG3SVSP474IRVKO7HAH62JLMV7XZC25GOLD"
 ASSET_CODE = "ALERIS"
+
 [[CATALOG.ENTRIES]]
 NAME = "ADTALEM"
 CATEGORY = "Education & Services"
 DESCRIPTION = "ADTALEM is listed in the education & services collection. Review issuer and asset information before trading."
-IMAGE = "https://armanixlm.pages.dev/assets/logos/adtalem.svg"
+IMAGE = "https://armanixlm.pages.dev/assets/logos/ADTALEM.png"
 ISSUER = "GBMR7CSCX5CPEBOKIY6VDIG3SVSP474IRVKO7HAH62JLMV7XZC25GOLD"
 ASSET_CODE = "ADTALEM"
+
 [[CATALOG.ENTRIES]]
 NAME = "ZOVIO"
 CATEGORY = "Education & Services"
 DESCRIPTION = "ZOVIO is listed in the education & services collection. Review issuer and asset information before trading."
-IMAGE = "https://armanixlm.pages.dev/assets/logos/zovio.svg"
+IMAGE = "https://armanixlm.pages.dev/assets/logos/ZOVIO.png"
 ISSUER = "GBMR7CSCX5CPEBOKIY6VDIG3SVSP474IRVKO7HAH62JLMV7XZC25GOLD"
 ASSET_CODE = "ZOVIO"
+
 [[CATALOG.ENTRIES]]
 NAME = "CAREER"
 CATEGORY = "Education & Services"
 DESCRIPTION = "CAREER is presented as a directory label in this showcase. Confirm the exact organization, issuer and asset details independently."
-IMAGE = "https://armanixlm.pages.dev/assets/logos/career.svg"
+IMAGE = "https://armanixlm.pages.dev/assets/logos/CAREER.png"
 ISSUER = "GBMR7CSCX5CPEBOKIY6VDIG3SVSP474IRVKO7HAH62JLMV7XZC25GOLD"
 ASSET_CODE = "CAREER"
+
 [[CATALOG.ENTRIES]]
 NAME = "LAUREATE"
 CATEGORY = "Education & Services"
 DESCRIPTION = "LAUREATE is listed in the education & services collection. Review issuer and asset information before trading."
-IMAGE = "https://armanixlm.pages.dev/assets/logos/laureate.svg"
+IMAGE = "https://armanixlm.pages.dev/assets/logos/LAUREATE.png"
 ISSUER = "GBMR7CSCX5CPEBOKIY6VDIG3SVSP474IRVKO7HAH62JLMV7XZC25GOLD"
 ASSET_CODE = "LAUREATE"
+
 [[CATALOG.ENTRIES]]
 NAME = "ADT"
 CATEGORY = "Security & Other"
 DESCRIPTION = "A security-services name associated with monitored protection and smart-home services."
-IMAGE = "https://armanixlm.pages.dev/assets/logos/adt.svg"
+IMAGE = "https://armanixlm.pages.dev/assets/logos/ADT.png"
 ISSUER = "GBMR7CSCX5CPEBOKIY6VDIG3SVSP474IRVKO7HAH62JLMV7XZC25GOLD"
 ASSET_CODE = "ADT"
+
 [[CATALOG.ENTRIES]]
 NAME = "SHERATON"
 CATEGORY = "Hospitality & Leisure"
 DESCRIPTION = "A hospitality name associated with hotels and travel stays."
-IMAGE = "https://armanixlm.pages.dev/assets/logos/sheraton.svg"
+IMAGE = "https://armanixlm.pages.dev/assets/logos/SHERATON.png"
 ISSUER = "GBMR7CSCX5CPEBOKIY6VDIG3SVSP474IRVKO7HAH62JLMV7XZC25GOLD"
 ASSET_CODE = "SHERATON"
+
 [[CATALOG.ENTRIES]]
 NAME = "PROMUS"
 CATEGORY = "Hospitality & Leisure"
 DESCRIPTION = "PROMUS is presented as a directory label in this showcase. Confirm the exact organization, issuer and asset details independently."
-IMAGE = "https://armanixlm.pages.dev/assets/logos/promus.svg"
+IMAGE = "https://armanixlm.pages.dev/assets/logos/PROMUS.png"
 ISSUER = "GBMR7CSCX5CPEBOKIY6VDIG3SVSP474IRVKO7HAH62JLMV7XZC25GOLD"
 ASSET_CODE = "PROMUS"
+
 [[CATALOG.ENTRIES]]
 NAME = "DOUBLETREE"
 CATEGORY = "Hospitality & Leisure"
 DESCRIPTION = "A hospitality name associated with full-service hotels."
-IMAGE = "https://armanixlm.pages.dev/assets/logos/doubletree.svg"
+IMAGE = "https://armanixlm.pages.dev/assets/logos/DOUBLETREE.png"
 ISSUER = "GBMR7CSCX5CPEBOKIY6VDIG3SVSP474IRVKO7HAH62JLMV7XZC25GOLD"
 ASSET_CODE = "DOUBLETREE"
+
 [[CATALOG.ENTRIES]]
 NAME = "CANOPY"
 CATEGORY = "Hospitality & Leisure"
 DESCRIPTION = "A hospitality label used for lifestyle hotel experiences."
-IMAGE = "https://armanixlm.pages.dev/assets/logos/canopy.svg"
+IMAGE = "https://armanixlm.pages.dev/assets/logos/CANOPY.png"
 ISSUER = "GBMR7CSCX5CPEBOKIY6VDIG3SVSP474IRVKO7HAH62JLMV7XZC25GOLD"
 ASSET_CODE = "CANOPY"
+
 [[CATALOG.ENTRIES]]
 NAME = "CONRAD"
 CATEGORY = "Hospitality & Leisure"
 DESCRIPTION = "A hospitality name associated with luxury hotels and resorts."
-IMAGE = "https://armanixlm.pages.dev/assets/logos/conrad.svg"
+IMAGE = "https://armanixlm.pages.dev/assets/logos/CONRAD.png"
 ISSUER = "GBMR7CSCX5CPEBOKIY6VDIG3SVSP474IRVKO7HAH62JLMV7XZC25GOLD"
 ASSET_CODE = "CONRAD"
+
 [[CATALOG.ENTRIES]]
 NAME = "WALDORF"
 CATEGORY = "Hospitality & Leisure"
 DESCRIPTION = "A hospitality name associated with luxury hotel experiences."
-IMAGE = "https://armanixlm.pages.dev/assets/logos/waldorf.svg"
+IMAGE = "https://armanixlm.pages.dev/assets/logos/WALDORF.png"
 ISSUER = "GBMR7CSCX5CPEBOKIY6VDIG3SVSP474IRVKO7HAH62JLMV7XZC25GOLD"
 ASSET_CODE = "WALDORF"
+
 [[CATALOG.ENTRIES]]
 NAME = "HILTON"
 CATEGORY = "Hospitality & Leisure"
 DESCRIPTION = "A hospitality group name associated with hotels and travel services."
-IMAGE = "https://armanixlm.pages.dev/assets/logos/hilton.svg"
+IMAGE = "https://armanixlm.pages.dev/assets/logos/HILTON.png"
 ISSUER = "GBMR7CSCX5CPEBOKIY6VDIG3SVSP474IRVKO7HAH62JLMV7XZC25GOLD"
 ASSET_CODE = "HILTON"
+
 [[CATALOG.ENTRIES]]
 NAME = "HAMPTON"
 CATEGORY = "Hospitality & Leisure"
 DESCRIPTION = "A hospitality name associated with hotel accommodation."
-IMAGE = "https://armanixlm.pages.dev/assets/logos/hampton.svg"
+IMAGE = "https://armanixlm.pages.dev/assets/logos/HAMPTON.png"
 ISSUER = "GBMR7CSCX5CPEBOKIY6VDIG3SVSP474IRVKO7HAH62JLMV7XZC25GOLD"
 ASSET_CODE = "HAMPTON"
+
 [[CATALOG.ENTRIES]]
 NAME = "ARCHON"
 CATEGORY = "Hospitality & Leisure"
 DESCRIPTION = "ARCHON is presented as a directory label in this showcase. Confirm the exact organization, issuer and asset details independently."
-IMAGE = "https://armanixlm.pages.dev/assets/logos/archon.svg"
+IMAGE = "https://armanixlm.pages.dev/assets/logos/ARCHON.png"
 ISSUER = "GBMR7CSCX5CPEBOKIY6VDIG3SVSP474IRVKO7HAH62JLMV7XZC25GOLD"
 ASSET_CODE = "ARCHON"
+
 [[CATALOG.ENTRIES]]
 NAME = "MGM"
 CATEGORY = "Hospitality & Leisure"
 DESCRIPTION = "An entertainment and hospitality name associated with resorts and leisure."
-IMAGE = "https://armanixlm.pages.dev/assets/logos/mgm.svg"
+IMAGE = "https://armanixlm.pages.dev/assets/logos/MGM.png"
 ISSUER = "GBMR7CSCX5CPEBOKIY6VDIG3SVSP474IRVKO7HAH62JLMV7XZC25GOLD"
 ASSET_CODE = "MGM"
+
 [[CATALOG.ENTRIES]]
 NAME = "BELLAGIO"
 CATEGORY = "Hospitality & Leisure"
 DESCRIPTION = "A hospitality and resort name associated with Las Vegas."
-IMAGE = "https://armanixlm.pages.dev/assets/logos/bellagio.svg"
+IMAGE = "https://armanixlm.pages.dev/assets/logos/BELLAGIO.png"
 ISSUER = "GBMR7CSCX5CPEBOKIY6VDIG3SVSP474IRVKO7HAH62JLMV7XZC25GOLD"
 ASSET_CODE = "BELLAGIO"
+
 [[CATALOG.ENTRIES]]
 NAME = "SANDS"
 CATEGORY = "Hospitality & Leisure"
 DESCRIPTION = "A hospitality and leisure name associated with destination resorts."
-IMAGE = "https://armanixlm.pages.dev/assets/logos/sands.svg"
+IMAGE = "https://armanixlm.pages.dev/assets/logos/SANDS.png"
 ISSUER = "GBMR7CSCX5CPEBOKIY6VDIG3SVSP474IRVKO7HAH62JLMV7XZC25GOLD"
 ASSET_CODE = "SANDS"
+
 [[CATALOG.ENTRIES]]
 NAME = "ROYALGOLD"
 CATEGORY = "Mining & Materials"
 DESCRIPTION = "A mining-sector name associated with royalty interests in precious metals."
-IMAGE = "https://armanixlm.pages.dev/assets/logos/royalgold.svg"
+IMAGE = "https://armanixlm.pages.dev/assets/logos/ROYALGOLD.png"
 ISSUER = "GBMR7CSCX5CPEBOKIY6VDIG3SVSP474IRVKO7HAH62JLMV7XZC25GOLD"
 ASSET_CODE = "ROYALGOLD"
+
 [[CATALOG.ENTRIES]]
 NAME = "NEWMONT"
 CATEGORY = "Mining & Materials"
 DESCRIPTION = "A mining name associated with gold and other mineral production."
-IMAGE = "https://armanixlm.pages.dev/assets/logos/newmont.svg"
+IMAGE = "https://armanixlm.pages.dev/assets/logos/NEWMONT.png"
 ISSUER = "GBMR7CSCX5CPEBOKIY6VDIG3SVSP474IRVKO7HAH62JLMV7XZC25GOLD"
 ASSET_CODE = "NEWMONT"
+
 [[CATALOG.ENTRIES]]
 NAME = "ORICA"
 CATEGORY = "Mining & Materials"
 DESCRIPTION = "A materials and mining-services name associated with explosives and blasting systems."
-IMAGE = "https://armanixlm.pages.dev/assets/logos/orica.svg"
+IMAGE = "https://armanixlm.pages.dev/assets/logos/ORICA.png"
 ISSUER = "GBMR7CSCX5CPEBOKIY6VDIG3SVSP474IRVKO7HAH62JLMV7XZC25GOLD"
 ASSET_CODE = "ORICA"
+
 [[CATALOG.ENTRIES]]
 NAME = "RANDGOLD"
 CATEGORY = "Mining & Materials"
 DESCRIPTION = "A mining-related name; verify the intended organization and current issuer details."
-IMAGE = "https://armanixlm.pages.dev/assets/logos/randgold.svg"
+IMAGE = "https://armanixlm.pages.dev/assets/logos/RANDGOLD.png"
 ISSUER = "GBMR7CSCX5CPEBOKIY6VDIG3SVSP474IRVKO7HAH62JLMV7XZC25GOLD"
 ASSET_CODE = "RANDGOLD"
+
 [[CATALOG.ENTRIES]]
-NAME = "RIO TINTO"
+NAME = "RIOTINTO"
 CATEGORY = "Brands & Organisations"
 DESCRIPTION = "A mining group name associated with metals and minerals."
-IMAGE = "https://armanixlm.pages.dev/assets/logos/rio-tinto.svg"
+IMAGE = "https://armanixlm.pages.dev/assets/logos/RIOTINTO.png"
 ISSUER = "GBMR7CSCX5CPEBOKIY6VDIG3SVSP474IRVKO7HAH62JLMV7XZC25GOLD"
-ASSET_CODE = "" # Directory label is not a valid 1–12 character alphanumeric Stellar asset code.
+ASSET_CODE = ""
+
 [[CATALOG.ENTRIES]]
 NAME = "FRESNILLO"
 CATEGORY = "Mining & Materials"
 DESCRIPTION = "A mining name associated with precious-metals production."
-IMAGE = "https://armanixlm.pages.dev/assets/logos/fresnillo.svg"
+IMAGE = "https://armanixlm.pages.dev/assets/logos/FRESNILLO.png"
 ISSUER = "GBMR7CSCX5CPEBOKIY6VDIG3SVSP474IRVKO7HAH62JLMV7XZC25GOLD"
 ASSET_CODE = "FRESNILLO"
+
 [[CATALOG.ENTRIES]]
 NAME = "VEDANTA"
 CATEGORY = "Mining & Materials"
 DESCRIPTION = "A resources group name associated with metals, mining and energy."
-IMAGE = "https://armanixlm.pages.dev/assets/logos/vedanta.svg"
+IMAGE = "https://armanixlm.pages.dev/assets/logos/VEDANTA.png"
 ISSUER = "GBMR7CSCX5CPEBOKIY6VDIG3SVSP474IRVKO7HAH62JLMV7XZC25GOLD"
 ASSET_CODE = "VEDANTA"
+
 [[CATALOG.ENTRIES]]
 NAME = "HOCHSCHILD"
 CATEGORY = "Mining & Materials"
 DESCRIPTION = "A mining name associated with precious metals."
-IMAGE = "https://armanixlm.pages.dev/assets/logos/hochschild.svg"
+IMAGE = "https://armanixlm.pages.dev/assets/logos/HOCHSCHILD.png"
 ISSUER = "GBMR7CSCX5CPEBOKIY6VDIG3SVSP474IRVKO7HAH62JLMV7XZC25GOLD"
 ASSET_CODE = "HOCHSCHILD"
+
 [[CATALOG.ENTRIES]]
 NAME = "ADM"
 CATEGORY = "Consumer & Healthcare"
 DESCRIPTION = "A food and agricultural processing name associated with supply chains and ingredients."
-IMAGE = "https://armanixlm.pages.dev/assets/logos/adm.svg"
+IMAGE = "https://armanixlm.pages.dev/assets/logos/ADM.png"
 ISSUER = "GBMR7CSCX5CPEBOKIY6VDIG3SVSP474IRVKO7HAH62JLMV7XZC25GOLD"
 ASSET_CODE = "ADM"
+
 [[CATALOG.ENTRIES]]
 NAME = "IBM"
 CATEGORY = "Technology & Media"
 DESCRIPTION = "A technology name associated with enterprise computing, software and services."
-IMAGE = "https://armanixlm.pages.dev/assets/logos/ibm.svg"
+IMAGE = "https://armanixlm.pages.dev/assets/logos/IBM.png"
 ISSUER = "GBMR7CSCX5CPEBOKIY6VDIG3SVSP474IRVKO7HAH62JLMV7XZC25GOLD"
 ASSET_CODE = "IBM"
+
 [[CATALOG.ENTRIES]]
 NAME = "EXXONMOBIL"
 CATEGORY = "Energy & Utilities"
 DESCRIPTION = "An energy name associated with oil, gas, chemicals and lower-emissions technologies."
-IMAGE = "https://armanixlm.pages.dev/assets/logos/exxonmobil.svg"
+IMAGE = "https://armanixlm.pages.dev/assets/logos/EXXONMOBIL.png"
 ISSUER = "GBMR7CSCX5CPEBOKIY6VDIG3SVSP474IRVKO7HAH62JLMV7XZC25GOLD"
 ASSET_CODE = "EXXONMOBIL"
+
 [[CATALOG.ENTRIES]]
 NAME = "EXPRESS"
 CATEGORY = "Luxury & Fashion"
 DESCRIPTION = "EXPRESS is listed in the luxury & fashion collection. Review issuer and asset information before trading."
-IMAGE = "https://armanixlm.pages.dev/assets/logos/express.svg"
+IMAGE = "https://armanixlm.pages.dev/assets/logos/EXPRESS.png"
 ISSUER = "GBMR7CSCX5CPEBOKIY6VDIG3SVSP474IRVKO7HAH62JLMV7XZC25GOLD"
 ASSET_CODE = "EXPRESS"
+
 [[CATALOG.ENTRIES]]
 NAME = "ORACLE"
 CATEGORY = "Technology & Media"
 DESCRIPTION = "A technology name associated with enterprise software, databases and cloud services."
-IMAGE = "https://armanixlm.pages.dev/assets/logos/oracle.svg"
+IMAGE = "https://armanixlm.pages.dev/assets/logos/ORACLE.png"
 ISSUER = "GBMR7CSCX5CPEBOKIY6VDIG3SVSP474IRVKO7HAH62JLMV7XZC25GOLD"
 ASSET_CODE = "ORACLE"
+
 [[CATALOG.ENTRIES]]
-NAME = "AT&T"
+NAME = "ATT"
 CATEGORY = "Technology & Media"
 DESCRIPTION = "A telecommunications name associated with connectivity and communications."
-IMAGE = "https://armanixlm.pages.dev/assets/logos/at-t.svg"
+IMAGE = "https://armanixlm.pages.dev/assets/logos/ATT.png"
 ISSUER = "GBMR7CSCX5CPEBOKIY6VDIG3SVSP474IRVKO7HAH62JLMV7XZC25GOLD"
-ASSET_CODE = "" # Directory label is not a valid 1–12 character alphanumeric Stellar asset code.
+ASSET_CODE = ""
+
 [[CATALOG.ENTRIES]]
 NAME = "INTEL"
 CATEGORY = "Technology & Media"
 DESCRIPTION = "A semiconductor name associated with processors and computing platforms."
-IMAGE = "https://armanixlm.pages.dev/assets/logos/intel.svg"
+IMAGE = "https://armanixlm.pages.dev/assets/logos/INTEL.png"
 ISSUER = "GBMR7CSCX5CPEBOKIY6VDIG3SVSP474IRVKO7HAH62JLMV7XZC25GOLD"
 ASSET_CODE = "INTEL"
+
 [[CATALOG.ENTRIES]]
 NAME = "EBAY"
 CATEGORY = "Technology & Media"
 DESCRIPTION = "An online marketplace name connecting buyers and sellers."
-IMAGE = "https://armanixlm.pages.dev/assets/logos/ebay.svg"
+IMAGE = "https://armanixlm.pages.dev/assets/logos/EBAY.png"
 ISSUER = "GBMR7CSCX5CPEBOKIY6VDIG3SVSP474IRVKO7HAH62JLMV7XZC25GOLD"
 ASSET_CODE = "EBAY"
+
 [[CATALOG.ENTRIES]]
 NAME = "BERKSHIRE"
 CATEGORY = "Payments & Banking"
 DESCRIPTION = "A holding-company name; verify the specific entity and asset issuer."
-IMAGE = "https://armanixlm.pages.dev/assets/logos/berkshire.svg"
+IMAGE = "https://armanixlm.pages.dev/assets/logos/BERKSHIRE.png"
 ISSUER = "GBMR7CSCX5CPEBOKIY6VDIG3SVSP474IRVKO7HAH62JLMV7XZC25GOLD"
 ASSET_CODE = "BERKSHIRE"
+
 [[CATALOG.ENTRIES]]
-NAME = "BEST BUY"
+NAME = "BESTBUY"
 CATEGORY = "Brands & Organisations"
 DESCRIPTION = "A retail name associated with consumer electronics and services."
-IMAGE = "https://armanixlm.pages.dev/assets/logos/best-buy.svg"
+IMAGE = "https://armanixlm.pages.dev/assets/logos/BESTBUY.png"
 ISSUER = "GBMR7CSCX5CPEBOKIY6VDIG3SVSP474IRVKO7HAH62JLMV7XZC25GOLD"
-ASSET_CODE = "" # Directory label is not a valid 1–12 character alphanumeric Stellar asset code.
+ASSET_CODE = ""
+
 [[CATALOG.ENTRIES]]
-NAME = "BANK OF AMERICA"
+NAME = "BANKAMERICA"
 CATEGORY = "Brands & Organisations"
 DESCRIPTION = "A banking name associated with consumer, commercial and investment services."
-IMAGE = "https://armanixlm.pages.dev/assets/logos/bank-of-america.svg"
+IMAGE = "https://armanixlm.pages.dev/assets/logos/BANKAMERICA.png"
 ISSUER = "GBMR7CSCX5CPEBOKIY6VDIG3SVSP474IRVKO7HAH62JLMV7XZC25GOLD"
-ASSET_CODE = "" # Directory label is not a valid 1–12 character alphanumeric Stellar asset code.
+ASSET_CODE = ""
+
 [[CATALOG.ENTRIES]]
 NAME = "PEPSICO"
 CATEGORY = "Consumer & Healthcare"
 DESCRIPTION = "A consumer-goods name associated with beverages and convenient foods."
-IMAGE = "https://armanixlm.pages.dev/assets/logos/pepsico.svg"
+IMAGE = "https://armanixlm.pages.dev/assets/logos/PEPSICO.png"
 ISSUER = "GBMR7CSCX5CPEBOKIY6VDIG3SVSP474IRVKO7HAH62JLMV7XZC25GOLD"
 ASSET_CODE = "PEPSICO"
+
 [[CATALOG.ENTRIES]]
 NAME = "TARGET"
 CATEGORY = "Consumer & Healthcare"
 DESCRIPTION = "A retail name associated with general merchandise and everyday shopping."
-IMAGE = "https://armanixlm.pages.dev/assets/logos/target.svg"
+IMAGE = "https://armanixlm.pages.dev/assets/logos/TARGET.png"
 ISSUER = "GBMR7CSCX5CPEBOKIY6VDIG3SVSP474IRVKO7HAH62JLMV7XZC25GOLD"
 ASSET_CODE = "TARGET"
+
 [[CATALOG.ENTRIES]]
 NAME = "3M"
 CATEGORY = "Consumer & Healthcare"
 DESCRIPTION = "A diversified technology and manufacturing name."
-IMAGE = "https://armanixlm.pages.dev/assets/logos/3m.svg"
+IMAGE = "https://armanixlm.pages.dev/assets/logos/3M.png"
 ISSUER = "GBMR7CSCX5CPEBOKIY6VDIG3SVSP474IRVKO7HAH62JLMV7XZC25GOLD"
 ASSET_CODE = "3M"
+
 [[CATALOG.ENTRIES]]
 NAME = "JOHNSON"
 CATEGORY = "Consumer & Healthcare"
 DESCRIPTION = "An ambiguous corporate label; verify the intended Johnson entity and issuer."
-IMAGE = "https://armanixlm.pages.dev/assets/logos/johnson.svg"
+IMAGE = "https://armanixlm.pages.dev/assets/logos/JOHNSON.png"
 ISSUER = "GBMR7CSCX5CPEBOKIY6VDIG3SVSP474IRVKO7HAH62JLMV7XZC25GOLD"
 ASSET_CODE = "JOHNSON"
+
 [[CATALOG.ENTRIES]]
-NAME = "GENERAL MILLS"
+NAME = "GENERAL"
 CATEGORY = "Brands & Organisations"
 DESCRIPTION = "A food company name associated with packaged foods and consumer brands."
-IMAGE = "https://armanixlm.pages.dev/assets/logos/general-mills.svg"
+IMAGE = "https://armanixlm.pages.dev/assets/logos/GENERAL.png"
 ISSUER = "GBMR7CSCX5CPEBOKIY6VDIG3SVSP474IRVKO7HAH62JLMV7XZC25GOLD"
-ASSET_CODE = "" # Directory label is not a valid 1–12 character alphanumeric Stellar asset code.
+ASSET_CODE = ""
+
+[[CATALOG.ENTRIES]]
+NAME = "MILLS"
+CATEGORY = "Brands & Organisations"
+DESCRIPTION = "A food company name associated with packaged foods and consumer brands."
+IMAGE = "https://armanixlm.pages.dev/assets/logos/MILLS.png"
+ISSUER = "GBMR7CSCX5CPEBOKIY6VDIG3SVSP474IRVKO7HAH62JLMV7XZC25GOLD"
+ASSET_CODE = ""
+
 [[CATALOG.ENTRIES]]
 NAME = "JPMORGAN"
 CATEGORY = "Payments & Banking"
 DESCRIPTION = "A financial-services name associated with banking and investment services."
-IMAGE = "https://armanixlm.pages.dev/assets/logos/jpmorgan.svg"
+IMAGE = "https://armanixlm.pages.dev/assets/logos/JPMORGAN.png"
 ISSUER = "GBMR7CSCX5CPEBOKIY6VDIG3SVSP474IRVKO7HAH62JLMV7XZC25GOLD"
 ASSET_CODE = "JPMORGAN"
+
 [[CATALOG.ENTRIES]]
 NAME = "DUPONT"
 CATEGORY = "Brands & Organisations"
 DESCRIPTION = "A materials-science name associated with specialty materials and innovation."
-IMAGE = "https://armanixlm.pages.dev/assets/logos/dupont.svg"
+IMAGE = "https://armanixlm.pages.dev/assets/logos/DUPONT.png"
 ISSUER = "GBMR7CSCX5CPEBOKIY6VDIG3SVSP474IRVKO7HAH62JLMV7XZC25GOLD"
 ASSET_CODE = "DUPONT"
+
 [[CATALOG.ENTRIES]]
-NAME = "DUKE ENERGY"
+NAME = "DUKEENERGY"
 CATEGORY = "Brands & Organisations"
 DESCRIPTION = "An energy name associated with electric and gas utility services."
-IMAGE = "https://armanixlm.pages.dev/assets/logos/duke-energy.svg"
+IMAGE = "https://armanixlm.pages.dev/assets/logos/DUKEENERGY.png"
 ISSUER = "GBMR7CSCX5CPEBOKIY6VDIG3SVSP474IRVKO7HAH62JLMV7XZC25GOLD"
-ASSET_CODE = "" # Directory label is not a valid 1–12 character alphanumeric Stellar asset code.
+ASSET_CODE = ""
+
 [[CATALOG.ENTRIES]]
-NAME = "RITE AID"
+NAME = "RITEAID"
 CATEGORY = "Brands & Organisations"
 DESCRIPTION = "A pharmacy retail name; verify current corporate and asset status."
-IMAGE = "https://armanixlm.pages.dev/assets/logos/rite-aid.svg"
+IMAGE = "https://armanixlm.pages.dev/assets/logos/RITEAID.png"
 ISSUER = "GBMR7CSCX5CPEBOKIY6VDIG3SVSP474IRVKO7HAH62JLMV7XZC25GOLD"
-ASSET_CODE = "" # Directory label is not a valid 1–12 character alphanumeric Stellar asset code.
-[[CATALOG.ENTRIES]]
+ASSET_CODE = ""
+
 NAME = "SANDISK"
 CATEGORY = "Technology & Media"
 DESCRIPTION = "A data-storage name associated with flash memory and storage products."
-IMAGE = "https://armanixlm.pages.dev/assets/logos/sandisk.svg"
+IMAGE = "https://armanixlm.pages.dev/assets/logos/SANDISK.png"
 ISSUER = "GBMR7CSCX5CPEBOKIY6VDIG3SVSP474IRVKO7HAH62JLMV7XZC25GOLD"
 ASSET_CODE = "SANDISK"
+
 [[CATALOG.ENTRIES]]
 NAME = "HOLDINGS"
 CATEGORY = "Security & Other"
 DESCRIPTION = "HOLDINGS is presented as a directory label in this showcase. Confirm the exact organization, issuer and asset details independently."
-IMAGE = "https://armanixlm.pages.dev/assets/logos/holdings.svg"
+IMAGE = "https://armanixlm.pages.dev/assets/logos/HOLDINGS.png"
 ISSUER = "GBMR7CSCX5CPEBOKIY6VDIG3SVSP474IRVKO7HAH62JLMV7XZC25GOLD"
 ASSET_CODE = "HOLDINGS"
+
 [[CATALOG.ENTRIES]]
 NAME = "CISCO"
 CATEGORY = "Technology & Media"
 DESCRIPTION = "A technology name associated with networking, cybersecurity and collaboration."
-IMAGE = "https://armanixlm.pages.dev/assets/logos/cisco.svg"
+IMAGE = "https://armanixlm.pages.dev/assets/logos/CISCO.png"
 ISSUER = "GBMR7CSCX5CPEBOKIY6VDIG3SVSP474IRVKO7HAH62JLMV7XZC25GOLD"
 ASSET_CODE = "CISCO"
+
 [[CATALOG.ENTRIES]]
 NAME = "CVS"
 CATEGORY = "Consumer & Healthcare"
 DESCRIPTION = "A healthcare and pharmacy-services name."
-IMAGE = "https://armanixlm.pages.dev/assets/logos/cvs.svg"
+IMAGE = "https://armanixlm.pages.dev/assets/logos/CVS.png"
 ISSUER = "GBMR7CSCX5CPEBOKIY6VDIG3SVSP474IRVKO7HAH62JLMV7XZC25GOLD"
 ASSET_CODE = "CVS"
+
 [[CATALOG.ENTRIES]]
 NAME = "DISNEY"
 CATEGORY = "Technology & Media"
 DESCRIPTION = "An entertainment name associated with film, television, streaming and experiences."
-IMAGE = "https://armanixlm.pages.dev/assets/logos/disney.svg"
+IMAGE = "https://armanixlm.pages.dev/assets/logos/DISNEY.png"
 ISSUER = "GBMR7CSCX5CPEBOKIY6VDIG3SVSP474IRVKO7HAH62JLMV7XZC25GOLD"
 ASSET_CODE = "DISNEY"
+
 [[CATALOG.ENTRIES]]
 NAME = "CHEVRON"
 CATEGORY = "Energy & Utilities"
 DESCRIPTION = "An energy name associated with oil, gas and energy technologies."
-IMAGE = "https://armanixlm.pages.dev/assets/logos/chevron.svg"
+IMAGE = "https://armanixlm.pages.dev/assets/logos/CHEVRON.png"
 ISSUER = "GBMR7CSCX5CPEBOKIY6VDIG3SVSP474IRVKO7HAH62JLMV7XZC25GOLD"
 ASSET_CODE = "CHEVRON"
+
 [[CATALOG.ENTRIES]]
 NAME = "FOX"
 CATEGORY = "Technology & Media"
 DESCRIPTION = "A media and entertainment name; verify the specific entity intended."
-IMAGE = "https://armanixlm.pages.dev/assets/logos/fox.svg"
+IMAGE = "https://armanixlm.pages.dev/assets/logos/FOX.png"
 ISSUER = "GBMR7CSCX5CPEBOKIY6VDIG3SVSP474IRVKO7HAH62JLMV7XZC25GOLD"
 ASSET_CODE = "FOX"
+
 [[CATALOG.ENTRIES]]
 NAME = "FIRST"
 CATEGORY = "Payments & Banking"
 DESCRIPTION = "FIRST is presented as a directory label in this showcase. Confirm the exact organization, issuer and asset details independently."
-IMAGE = "https://armanixlm.pages.dev/assets/logos/first.svg"
+IMAGE = "https://armanixlm.pages.dev/assets/logos/FIRST.png"
 ISSUER = "GBMR7CSCX5CPEBOKIY6VDIG3SVSP474IRVKO7HAH62JLMV7XZC25GOLD"
 ASSET_CODE = "FIRST"
+
 [[CATALOG.ENTRIES]]
 NAME = "PGIM"
 CATEGORY = "Insurance & Investment"
 DESCRIPTION = "An investment-management name associated with institutional and individual investors."
-IMAGE = "https://armanixlm.pages.dev/assets/logos/pgim.svg"
+IMAGE = "https://armanixlm.pages.dev/assets/logos/PGIM.png"
 ISSUER = "GBMR7CSCX5CPEBOKIY6VDIG3SVSP474IRVKO7HAH62JLMV7XZC25GOLD"
 ASSET_CODE = "PGIM"
+
 [[CATALOG.ENTRIES]]
-NAME = "GMO LLC"
+NAME = "GMOLLC"
 CATEGORY = "Brands & Organisations"
 DESCRIPTION = "GMO LLC is presented as a directory label in this showcase. Confirm the exact organization, issuer and asset details independently."
-IMAGE = "https://armanixlm.pages.dev/assets/logos/gmo-llc.svg"
+IMAGE = "https://armanixlm.pages.dev/assets/logos/GMOLLC.png"
 ISSUER = "GBMR7CSCX5CPEBOKIY6VDIG3SVSP474IRVKO7HAH62JLMV7XZC25GOLD"
-ASSET_CODE = "" # Directory label is not a valid 1–12 character alphanumeric Stellar asset code.
+ASSET_CODE = ""
+
 [[CATALOG.ENTRIES]]
 NAME = "METLIFE"
 CATEGORY = "Insurance & Investment"
 DESCRIPTION = "An insurance and financial-services name."
-IMAGE = "https://armanixlm.pages.dev/assets/logos/metlife.svg"
+IMAGE = "https://armanixlm.pages.dev/assets/logos/METLIFE.png"
 ISSUER = "GBMR7CSCX5CPEBOKIY6VDIG3SVSP474IRVKO7HAH62JLMV7XZC25GOLD"
 ASSET_CODE = "METLIFE"
+
 [[CATALOG.ENTRIES]]
 NAME = "HOLT"
 CATEGORY = "Security & Other"
 DESCRIPTION = "HOLT is presented as a directory label in this showcase. Confirm the exact organization, issuer and asset details independently."
-IMAGE = "https://armanixlm.pages.dev/assets/logos/holt.svg"
+IMAGE = "https://armanixlm.pages.dev/assets/logos/HOLT.png"
 ISSUER = "GBMR7CSCX5CPEBOKIY6VDIG3SVSP474IRVKO7HAH62JLMV7XZC25GOLD"
 ASSET_CODE = "HOLT"
+
 
 [PROJECT_STATEMENT]
 OWNER_PROVIDED_TEXT = "The token and its website will remain active on Cloudflare indefinitely. The buyer holds full, definitive ownership of the tokens."
