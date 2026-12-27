@@ -687,6 +687,7 @@ image = "https://armanixlm.pages.dev/assets/logos/RITEAID.png"
 issuer = "GBMR7CSCX5CPEBOKIY6VDIG3SVSP474IRVKO7HAH62JLMV7XZC25GOLD"
 code = "RITEAID"
 
+[[CURRENCIES]]
 name = "SANDISK"
 conditions = "Technology & Media"
 desc = "A data-storage name associated with flash memory and storage products."
