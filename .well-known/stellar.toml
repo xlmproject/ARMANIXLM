@@ -1,3 +1,6 @@
+NETWORK_PASSPHRASE = "Public Global Stellar Network ; September 2015"
+VERSION = "3.0.0"
+
 [DOCUMENTATION]
 ORG_NAME = "ARMANIS"
 ORG_DBA = "The token and its website will remain active on Cloudflare indefinitely. The buyer holds full, definitive ownership of the tokens."
