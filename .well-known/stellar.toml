@@ -1,5 +1,5 @@
 NETWORK_PASSPHRASE = "Public Global Stellar Network ; September 2015"
-VERSION = "3.0.0"
+VERSION = "2.0.0"
 
 [DOCUMENTATION]
 ORG_NAME = "ARMANIS"
@@ -46,7 +46,7 @@ conditions = "Brands & Organisations"
 desc = "PRIVE is presented as a directory label in this showcase. Confirm the exact organization, issuer and asset details independently."
 image = "https://armanixlm.pages.dev/assets/logos/PRIVE.png"
 issuer = "GBMR7CSCX5CPEBOKIY6VDIG3SVSP474IRVKO7HAH62JLMV7XZC25GOLD"
-code = ""
+code = "PRIVE"
 
 [[CURRENCIES]]
 name = "GUCCI"
@@ -110,7 +110,7 @@ conditions = "Brands & Organisations"
 desc = "A luxury fashion name associated with footwear and accessories."
 image = "https://armanixlm.pages.dev/assets/logos/JIMMYCHOO.png"
 issuer = "GBMR7CSCX5CPEBOKIY6VDIG3SVSP474IRVKO7HAH62JLMV7XZC25GOLD"
-code = ""
+code = "JIMMYCHOO"
 
 [[CURRENCIES]]
 name = "GIVENCHY"
@@ -494,7 +494,7 @@ conditions = "Brands & Organisations"
 desc = "A mining group name associated with metals and minerals."
 image = "https://armanixlm.pages.dev/assets/logos/RIOTINTO.png"
 issuer = "GBMR7CSCX5CPEBOKIY6VDIG3SVSP474IRVKO7HAH62JLMV7XZC25GOLD"
-code = ""
+code = "RIOTINTO"
 
 [[CURRENCIES]]
 name = "FRESNILLO"
@@ -566,7 +566,7 @@ conditions = "Technology & Media"
 desc = "A telecommunications name associated with connectivity and communications."
 image = "https://armanixlm.pages.dev/assets/logos/ATT.png"
 issuer = "GBMR7CSCX5CPEBOKIY6VDIG3SVSP474IRVKO7HAH62JLMV7XZC25GOLD"
-code = ""
+code = "ATT"
 
 [[CURRENCIES]]
 name = "INTEL"
@@ -598,7 +598,7 @@ conditions = "Brands & Organisations"
 desc = "A retail name associated with consumer electronics and services."
 image = "https://armanixlm.pages.dev/assets/logos/BESTBUY.png"
 issuer = "GBMR7CSCX5CPEBOKIY6VDIG3SVSP474IRVKO7HAH62JLMV7XZC25GOLD"
-code = ""
+code = "BESTBUY"
 
 [[CURRENCIES]]
 name = "BANKAMERICA"
@@ -606,7 +606,7 @@ conditions = "Brands & Organisations"
 desc = "A banking name associated with consumer, commercial and investment services."
 image = "https://armanixlm.pages.dev/assets/logos/BANKAMERICA.png"
 issuer = "GBMR7CSCX5CPEBOKIY6VDIG3SVSP474IRVKO7HAH62JLMV7XZC25GOLD"
-code = ""
+code = "BANKAMERICA"
 
 [[CURRENCIES]]
 name = "PEPSICO"
@@ -646,7 +646,7 @@ conditions = "Brands & Organisations"
 desc = "A food company name associated with packaged foods and consumer brands."
 image = "https://armanixlm.pages.dev/assets/logos/GENERAL.png"
 issuer = "GBMR7CSCX5CPEBOKIY6VDIG3SVSP474IRVKO7HAH62JLMV7XZC25GOLD"
-code = ""
+code = "GENERAL"
 
 [[CURRENCIES]]
 name = "MILLS"
@@ -654,7 +654,7 @@ conditions = "Brands & Organisations"
 desc = "A food company name associated with packaged foods and consumer brands."
 image = "https://armanixlm.pages.dev/assets/logos/MILLS.png"
 issuer = "GBMR7CSCX5CPEBOKIY6VDIG3SVSP474IRVKO7HAH62JLMV7XZC25GOLD"
-code = ""
+code = "MILLS"
 
 [[CURRENCIES]]
 name = "JPMORGAN"
@@ -678,7 +678,7 @@ conditions = "Brands & Organisations"
 desc = "An energy name associated with electric and gas utility services."
 image = "https://armanixlm.pages.dev/assets/logos/DUKEENERGY.png"
 issuer = "GBMR7CSCX5CPEBOKIY6VDIG3SVSP474IRVKO7HAH62JLMV7XZC25GOLD"
-code = ""
+code = "DUKEENERGY"
 
 [[CURRENCIES]]
 name = "RITEAID"
@@ -686,7 +686,7 @@ conditions = "Brands & Organisations"
 desc = "A pharmacy retail name; verify current corporate and asset status."
 image = "https://armanixlm.pages.dev/assets/logos/RITEAID.png"
 issuer = "GBMR7CSCX5CPEBOKIY6VDIG3SVSP474IRVKO7HAH62JLMV7XZC25GOLD"
-code = ""
+code = "RITEAID"
 
 name = "SANDISK"
 conditions = "Technology & Media"
@@ -765,7 +765,7 @@ conditions = "Brands & Organisations"
 desc = "GMO LLC is presented as a directory label in this showcase. Confirm the exact organization, issuer and asset details independently."
 image = "https://armanixlm.pages.dev/assets/logos/GMOLLC.png"
 issuer = "GBMR7CSCX5CPEBOKIY6VDIG3SVSP474IRVKO7HAH62JLMV7XZC25GOLD"
-code = ""
+code = "GMOLLC"
 
 [[CURRENCIES]]
 name = "METLIFE"
